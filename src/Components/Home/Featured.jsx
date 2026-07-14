@@ -4,14 +4,14 @@ import Products from "../../Data/Homeprodacts";
 function Second() {
   return (
     <>
-      <div className="flex items-center gap-4 py-7 px-7 pt-30">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 py-5 px-5 pt-30">
         <div className="w-200">
           <p className="text-xl ">Featured Properties</p>
           <h1 className="text-3xl md:text-5xl">
             Explore our featured listings
           </h1>
         </div>
-        <div className="w-90 text-center">
+        <div className=" lg:w-90 lg:ml-50 ">
           From modern city apartments to spacious family homes, find the one
           that feels just right.
         </div>
@@ -219,7 +219,7 @@ function Second() {
         </div>
 
         {/* Benefits + cards */}
-        <div className="flex flex-col gap-6 mt-10">
+        <div className="flex flex-col gap-6 mt-60">
           <div>
             <p>Our Benefits</p>
             <h1 className="text-3xl md:text-4xl font-semibold">

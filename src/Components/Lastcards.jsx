@@ -40,12 +40,12 @@ function Last() {
       </div>
 
       <section className="mt-15">
-        <div className="flex flex-col lg:flex-row py-12 px-12 gap-12 lg:gap-20">
-          <div className="w-full lg:w-1/3">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 py-5 px-5">
+          <div className="">
             <p>Latest New</p>
             <h1 className="text-4xl ">Insights & Updates</h1>
           </div>
-          <div className="w-full lg:w-1/2  ml-30">
+          <div className="w-full lg:w-1/2  lg:ml-50">
             <p>
               Stay informed with expert tips, market trends, and property advice
               to guide your real estate journey.

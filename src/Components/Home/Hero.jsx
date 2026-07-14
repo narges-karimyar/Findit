@@ -142,7 +142,7 @@ function Nav() {
             autoPlay
             muted
             loop
-            className="w-500 h-200 py-15 px-15 rounded-xl"
+            className="w-500 h-200 py-15 px-15 rounded-xl md:h-0"
           >
             <source src={Products[0].image} type="video/mp4" />
           </video>
