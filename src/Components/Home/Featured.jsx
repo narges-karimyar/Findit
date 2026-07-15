@@ -219,7 +219,7 @@ function Second() {
         </div>
 
         {/* Benefits + cards */}
-        <div className="flex flex-col gap-6 mt-60">
+        <div className="flex flex-col gap-6 mt-20">
           <div>
             <p>Our Benefits</p>
             <h1 className="text-3xl md:text-4xl font-semibold">

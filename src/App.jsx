@@ -10,6 +10,7 @@ import About from "./Components/About/About";
 import Agents from "./Components/Agents/Agents";
 import Blog from "./Components/Blog/Blog";
 import Properties from "./Components/Properties/Properties";
+import Header from "./Components/Home/Header";
 
 // Placeholder pages — not built yet
 function Contact() {
@@ -22,6 +23,7 @@ function SubmitProperty() {
 function Home() {
   return (
     <>
+      <Header />
       <Second />
       <PropertyCard />
       <TestimonialsMarquee />
