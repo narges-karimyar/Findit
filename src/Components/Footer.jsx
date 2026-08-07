@@ -3,19 +3,18 @@ import Products from "../Data/Homeprodacts";
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white  mt-20">
-      {/* CTA section with background image */}
+    <footer className="bg-black text-white  mt-90 ">
       <div className="relative px-5 pt-10">
-        <div className="relative rounded-2xl overflow-hidden max-w-6xl mx-auto">
+        <div className="relative rounded-2xl overflow-hidden max-w-6xl mx-auto mt-[-200px]">
           <img
             src={Products[20].image}
             alt={Products[20].name}
-            className="w-full h-[420px] object-cover"
+            className="w-full h-[420px] object-cover "
           />
-          <div className="absolute inset-0 bg-black/50"></div>
+          <div class="absolute bottom-0 left-0 right-0 h-100 bg-gradient-to-t from-[#000] to-transparent"></div>
 
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
-            <h1 className="text-white text-4xl md:text-5xl font-medium max-w-2xl">
+            <h1 className="text-white text-xl md:text-3xl font-medium max-w-2xl">
               Ready to find your dream home?
             </h1>
             <p className="text-white/80 max-w-lg mt-5">
