@@ -11,7 +11,7 @@ export default function Footer() {
             alt={Products[20].name}
             className="w-full h-[420px] object-cover "
           />
-          <div class="absolute bottom-0 left-0 right-0 h-100 bg-gradient-to-t from-[#000] to-transparent"></div>
+          <div className="absolute bottom-0 left-0 right-0 h-100 bg-gradient-to-t from-[#000] to-transparent"></div>
 
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
             <h1 className="text-white text-xl md:text-3xl font-medium max-w-2xl">

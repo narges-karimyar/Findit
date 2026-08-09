@@ -21,6 +21,16 @@ import positionbutton from "../assets/positionbutton.avif";
 import twoparttwo from "../assets/twoparttwo.avif";
 import oneparttwo from "../assets/oneparttwo.avif";
 import footer from "../assets/footer.webp";
+import img3 from "../assets/img3.avif";
+import image4 from "../assets/image4.avif";
+import image5 from "../assets/image5.avif";
+import image6 from "../assets/image6.avif";
+import image7 from "../assets/image7.avif";
+import image8 from "../assets/image8.avif";
+import image9 from "../assets/image9.avif";
+import image10 from "../assets/image10.avif";
+import image11 from "../assets/image11.avif";
+import image12 from "../assets/image12.avif";
 
 let Products = [
   {
@@ -137,6 +147,56 @@ let Products = [
     id: "22",
     name: "Product22",
     image: oneparttwo,
+  },
+  {
+    id: "23",
+    name: "Product23",
+    image: img3,
+  },
+  {
+    id: "24",
+    name: "Product24",
+    image: image4,
+  },
+  {
+    id: "25",
+    name: "Product25",
+    image: image5,
+  },
+  {
+    id: "26",
+    name: "Product26",
+    image: image6,
+  },
+  {
+    id: "27",
+    name: "Product27",
+    image: image7,
+  },
+  {
+    id: "28",
+    name: "Product28",
+    image: image8,
+  },
+  {
+    id: "29",
+    name: "Product29",
+    image: image9,
+  },
+  {
+    id: "30",
+    name: "Product30",
+    image: image10,
+  },
+  {
+    id: "31",
+    name: "Product13",
+    image: image11,
+  },
+  {
+    id: "32",
+    name: "Product32",
+    image: image12,
   },
 ];
 
