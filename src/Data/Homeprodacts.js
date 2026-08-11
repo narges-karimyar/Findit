@@ -31,6 +31,9 @@ import image9 from "../assets/image9.avif";
 import image10 from "../assets/image10.avif";
 import image11 from "../assets/image11.avif";
 import image12 from "../assets/image12.avif";
+import leftimg from "../assets/leftimg.avif";
+import abouone from "../assets/abouone.avif";
+import aboutwo from "../assets/aboutwo.avif";
 
 let Products = [
   {
@@ -197,6 +200,21 @@ let Products = [
     id: "32",
     name: "Product32",
     image: image12,
+  },
+  {
+    id: "33",
+    name: "Product33",
+    image: leftimg,
+  },
+  {
+    id: "34",
+    name: "Product34",
+    image: abouone,
+  },
+  {
+    id: "35",
+    name: "Product35",
+    image: aboutwo,
   },
 ];
 
