@@ -66,8 +66,8 @@ function About({
             </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] mt-10">
-          <div className="border-1  mx-5 h-120 w-100  mt-15  rounded-2xl">
+        <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] mt-10 md:mt-20">
+          <div className="border-1  mx-5 h-120 w-100  mt-15  rounded-2xl sm:mb-20">
             <aside className="py-5 px-5">
               <h1 className="text-2xl">Explore : All</h1>
               <p className="mt-5">
@@ -111,9 +111,9 @@ function About({
             </aside>
           </div>
 
-          <section className="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-2 gap-8 px-9 py-1  ">
+          <section className="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-2 gap-8 px-9 py-1 mt-15">
             {/* 1 */}
-            <div className="rounded-3xl bg-gray-50 shadow-sm overflow-hidden w-full">
+            <div className="rounded-3xl bg-gray-50 shadow-sm overflow-hidden w-full ">
               {/* Image with badges */}
               <div className="relative">
                 <img
@@ -900,7 +900,7 @@ function About({
             className="h-150 w-110 rounded-2xl shrink-0"
           />
 
-          <div className="divide-y divide-[#3a3a30] w-fit   pl-30">
+          <div className="divide-y divide-[#3a3a30] w-fit ">
             {faqs.map((faq, index) => {
               const isOpen = openIndex === index;
               return (

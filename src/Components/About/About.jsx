@@ -311,14 +311,14 @@ function About() {
           </p>
         </div>
       </div>
-      <div className="flex flex-col lg:flex-row justify-start items-start gap-6  py-20 px-20">
+      <div className="flex flex-col lg:flex-row justify-start items-start gap-6  py-20 px-20  ">
         <img
           src={Products[33].image}
           alt={Products[33].name}
           className="h-150 w-110 rounded-2xl shrink-0"
         />
 
-        <div className="divide-y divide-[#3a3a30] w-fit   pl-30">
+        <div className="divide-y divide-[#3a3a30] w-fit  text-start ">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
